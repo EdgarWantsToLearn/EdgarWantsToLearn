@@ -41,6 +41,8 @@ RiskTech · RegTech · FinTech · Risk Automation · Software Engineering · GRC
 
 <div align="center">
 
+![Snake moving across my GitHub contribution graph](./assets/contribution-snake.svg)
+
 ![Risk expertise. Technology mindset.](./assets/profile-signature.svg)
 
 </div>
