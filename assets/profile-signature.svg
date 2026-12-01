@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="32" viewBox="0 0 370 32" role="img" aria-labelledby="title">
+  <title id="title">Risk expertise. Technology mindset.</title>
+  <style>
+    text { fill: #365b79; font: italic 17px Georgia, serif; }
+    @media (prefers-color-scheme: dark) { text { fill: #a4c4db; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: reveal 7s ease-in-out infinite; }
+      @keyframes reveal {
+        0%, 100% { width: 0; }
+        43%, 92% { width: 370px; }
+      }
+    }
+  </style>
+  <defs><clipPath id="line"><rect class="reveal" width="370" height="32"/></clipPath></defs>
+  <text x="185" y="23" text-anchor="middle" clip-path="url(#line)">Risk expertise. Technology mindset.</text>
+</svg>
