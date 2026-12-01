@@ -1,6 +1,6 @@
 <div align="center">
 
-![Risk Management](https://capsule-render.vercel.app/api?type=rect&color=0:0D1726,100:193B59&height=150&text=RISK%20MANAGEMENT&fontColor=FFFFFF&fontSize=38&desc=Audit%20%7C%20Consulting%20%7C%20Control%20%7C%20Technology&descSize=16&descAlignY=75)
+![Risk Management — two simulated payments share invoice INV-1042. Duplicate payment detected.](./assets/audit-payments.svg)
 
 ### Risk Management × Computer Science
 
