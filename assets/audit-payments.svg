@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-labelledby="title description">
+  <title id="title">Risk Management — Duplicate payment detected</title>
+  <desc id="description">A fictional payment ledger scrolls and pauses. Two payments to Northline for EUR 1,240.00 reference invoice INV-1042.</desc>
+  <style>
+    text { font-family: system-ui, sans-serif; fill: #e8f1f5; }
+    .mono { font-family: ui-monospace, Consolas, monospace; }
+    .column { fill: #9ab4c3; font-size: 13px; letter-spacing: 1.8px; }
+    .line { font-size: 19px; }
+    .signal { fill: #ffce80; }
+    .scan { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .feed { animation: scroll 8s linear infinite; }
+      .match { animation: highlight 8s linear infinite; }
+      .alert { animation: alert 8s linear infinite; }
+      .scan { animation: scan 8s linear infinite; }
+      @keyframes scroll { 0%, 6% { transform: translateY(108px); } 44%, 100% { transform: translateY(0); } }
+      @keyframes highlight { 0%, 48%, 100% { opacity: 0; } 55%, 95% { opacity: 1; } }
+      @keyframes alert { 0%, 58%, 100% { opacity: 0; } 64%, 95% { opacity: 1; } }
+      @keyframes scan { 0%, 48% { opacity: 1; } 54%, 100% { opacity: 0; } }
+    }
+  </style>
+  <defs><clipPath id="window"><rect x="28" y="106" width="904" height="108"/></clipPath></defs>
+  <rect width="960" height="294" rx="14" fill="#101e2c"/>
+  <rect x="28" y="24" width="4" height="32" rx="2" fill="#79d8ca"/>
+  <text x="50" y="50" font-size="30" font-weight="650">Risk Management</text>
+  <text x="930" y="47" text-anchor="end" font-size="16" fill="#bacbd5">Audit · Consulting · Control · Technology</text>
+  <rect x="28" y="72" width="904" height="146" rx="6" fill="#152939"/>
+  <g class="column mono" style="fill:#9ab4c3">
+    <text class="column" x="48" y="96">TIME</text><text class="column" x="202" y="96">INVOICE</text>
+    <text class="column" x="430" y="96">PAYEE</text><text class="column" x="908" y="96" text-anchor="end">AMOUNT / EUR</text>
+  </g>
+  <g clip-path="url(#window)"><g class="feed">
+    <g transform="translate(0 -2)">
+      <g class="mono line"><text x="48" y="25">09:36</text><text x="202" y="25">INV-1039</text><text x="430" y="25">Meridian</text><text x="908" y="25" text-anchor="end">640.00</text></g>
+    </g>
+    <g transform="translate(0 34)">
+      <g class="mono line"><text x="48" y="25">09:42</text><text x="202" y="25">INV-1040</text><text x="430" y="25">Aster</text><text x="908" y="25" text-anchor="end">912.00</text></g>
+    </g>
+    <g transform="translate(0 70)">
+      <g class="mono line"><text x="48" y="25">09:48</text><text x="202" y="25">INV-1041</text><text x="430" y="25">Juniper</text><text x="908" y="25" text-anchor="end">275.00</text></g>
+    </g>
+    <g transform="translate(0 106)">
+      <g class="match"><rect x="30" y="1" width="900" height="34" rx="3" fill="#42392e"/><rect x="30" y="1" width="3" height="34" fill="#ffce80"/></g>
+      <g class="mono line"><text x="48" y="25">09:52</text><text x="202" y="25">INV-1042</text><text x="430" y="25">Northline</text><text x="908" y="25" text-anchor="end">1,240.00</text></g>
+    </g>
+    <g transform="translate(0 142)">
+      <g class="mono line"><text x="48" y="25">09:55</text><text x="202" y="25">INV-1043</text><text x="430" y="25">Aster</text><text x="908" y="25" text-anchor="end">360.00</text></g>
+    </g>
+    <g transform="translate(0 178)">
+      <g class="match"><rect x="30" y="1" width="900" height="34" rx="3" fill="#42392e"/><rect x="30" y="1" width="3" height="34" fill="#ffce80"/></g>
+      <g class="mono line"><text x="48" y="25">10:01</text><text x="202" y="25">INV-1042</text><text x="430" y="25">Northline</text><text x="908" y="25" text-anchor="end">1,240.00</text></g>
+    </g>
+  </g></g>
+  <path d="M28 235h904" stroke="#304758"/>
+  <g class="scan"><circle cx="40" cy="263" r="5" fill="#79d8ca"/><text x="58" y="270" font-size="20">Scanning payments…</text></g>
+  <g class="alert"><path d="m40 251 11 19H29z" fill="#ffce80"/><path d="M40 257v6m0 2v2" stroke="#322a20" stroke-width="2"/><text class="signal" x="60" y="270" font-size="21" font-weight="600">Duplicate payment detected</text></g>
+  <text x="930" y="268" text-anchor="end" class="column mono">SIMULATED PAYMENTS</text>
+</svg>
