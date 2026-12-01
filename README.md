@@ -41,6 +41,6 @@ RiskTech · RegTech · FinTech · Risk Automation · Software Engineering · GRC
 
 <div align="center">
 
-*Risk expertise. Technology mindset.*
+![Risk expertise. Technology mindset.](./assets/profile-signature.svg)
 
 </div>
